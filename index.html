@@ -3,61 +3,399 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Plate Hunter — Собери 999 номеров</title>
-  <meta name="description" content="Казуальная игра-коллекционер: собирай. автомобильные номера от 000 до 999, строй карту города, лови редкие комбинации.">
+  <title>Plate Hunter — Собери все 999 номеров</title>
+  <meta name="description" content="Казуальная игра-коллекционер: собирай автомобильные номера от 000 до 999, распознавай через камеру, строй карту находок и лови редкие комбинации.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="header">
-    <div class="container">
-      <a href="./" class="logo">Plate Hunter</a>
+
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="./" class="logo">
+        <span class="logo-mark">PH</span>
+        <span>Plate Hunter</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#how">Как это работает</a>
+        <a href="#features">Возможности</a>
+        <a href="#modes">Режимы</a>
+        <a href="#team">Команда</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <h1>Собери все 999 номеров</h1>
-        <p class="lead">Наводи камеру на машины, распознавай номера и строй личную карту находок. Лови редкие комбинации в своём городе.</p>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Скоро на Android</span>
+        <h1>Собери все <span class="highlight">999</span> номеров</h1>
+        <p class="lead">Наводи камеру на машины, распознавай номера и строй личную карту находок. Лови редкие комбинации — в расслабленном режиме или в строгом челлендже.</p>
         <div class="cta">
           <a href="#" class="btn btn-primary" aria-disabled="true">Скоро в Google Play</a>
+          <a href="#features" class="btn btn-ghost">Что внутри</a>
+        </div>
+        <ul class="hero-points">
+          <li>Бесплатно</li>
+          <li>Работает офлайн</li>
+          <li>Фото не покидают телефон</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="phone">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="phone-title">Коллекция</div>
+            <div class="phone-progress">
+              <span>Собрано</span>
+              <strong>127 / 999</strong>
+            </div>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+            <div class="phone-grid">
+              <span class="cell found">001</span>
+              <span class="cell">002</span>
+              <span class="cell">003</span>
+              <span class="cell">004</span>
+              <span class="cell">005</span>
+              <span class="cell">006</span>
+              <span class="cell found">007</span>
+              <span class="cell">008</span>
+              <span class="cell">009</span>
+              <span class="cell">010</span>
+              <span class="cell">011</span>
+              <span class="cell found">012</span>
+              <span class="cell">013</span>
+              <span class="cell">014</span>
+              <span class="cell">015</span>
+              <span class="cell">016</span>
+              <span class="cell">017</span>
+              <span class="cell">018</span>
+              <span class="cell">019</span>
+              <span class="cell">020</span>
+              <span class="cell">021</span>
+              <span class="cell">022</span>
+              <span class="cell found">023</span>
+              <span class="cell">024</span>
+              <span class="cell">025</span>
+              <span class="cell">026</span>
+              <span class="cell found">027</span>
+              <span class="cell">028</span>
+              <span class="cell">029</span>
+              <span class="cell">030</span>
+            </div>
+          </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="features">
-      <div class="container">
-        <h2>Что внутри</h2>
-        <div class="grid">
-          <div class="feature">
-            <h3>Распознавание номеров</h3>
-            <p>Наведи камеру — приложение само подскажет три цифры. Подтверждаешь одним касанием.</p>
-          </div>
-          <div class="feature">
-            <h3>Коллекция 000–999</h3>
-            <p>Два режима: расслабленный сбор в любом порядке и строгий — по порядку.</p>
-          </div>
-          <div class="feature">
-            <h3>Карта находок</h3>
-            <p>Каждый пойманный номер ставит точку на карту. Видно, где машин больше всего.</p>
-          </div>
-          <div class="feature">
-            <h3>Редкость по городу</h3>
-            <p>Один и тот же номер обычен в Москве и редок в маленьком городе.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
+  <!-- HOW IT WORKS -->
+  <section id="how" class="section">
     <div class="container">
-      <p>&copy; 2026 Plate Hunter</p>
-      <nav>
+      <div class="section-head">
+        <h2>Как это работает</h2>
+        <p>Три шага — и номер в коллекции.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Наведи камеру</h3>
+          <p>Приложение само находит номер в кадре и подсвечивает три цифры.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Подтверди</h3>
+          <p>Одно касание — и номер засчитан. Ошибся? Поправь вручную.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Собирай коллекцию</h3>
+          <p>Следи за прогрессом, открывай редкие комбинации и достигай целей.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="section section-soft">
+    <div class="container">
+      <div class="section-head">
+        <h2>Что внутри</h2>
+        <p>Не просто счётчик — целая экосистема для охотников за номерами.</p>
+      </div>
+      <div class="features-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+              <circle cx="12" cy="13" r="4"/>
+            </svg>
+          </div>
+          <h3>Распознавание номеров</h3>
+          <p>Встроенный OCR читает три цифры прямо на устройстве. Без интернета и без отправки фото на сервер.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+              <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+              <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+              <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+            </svg>
+          </div>
+          <h3>Коллекция 000–999</h3>
+          <p>Полная сетка из 1000 номеров. Видно, что уже собрано, а какие дыры осталось закрыть.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <h3>Карта находок</h3>
+          <p>Каждый пойманный номер ставит точку на карту. Видно, где машин больше всего — от парковок ТЦ до трасс.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+            </svg>
+          </div>
+          <h3>Редкость по городу</h3>
+          <p>Один и тот же номер обычен в Москве и редкость в маленьком городе. Рейтинг зависит от места и времени.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 6h6l2 3h10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6z"/>
+              <path d="M8 13h8M8 17h5"/>
+            </svg>
+          </div>
+          <h3>Тематические коллекции</h3>
+          <p>Палиндромы, лесенки, триплеты, круглые сотни — десятки маленьких целей поверх основной.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 9a6 6 0 0 0 12 0V4H6z"/>
+              <path d="M6 4H3v3a3 3 0 0 0 3 3"/>
+              <path d="M18 4h3v3a3 3 0 0 1-3 3"/>
+              <path d="M9 21h6M12 17v4"/>
+            </svg>
+          </div>
+          <h3>Обмен дубликатами <span class="tag">скоро</span></h3>
+          <p>Повторный номер становится дубликатом — им можно поделиться с друзьями или обменять на нужный.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MODES -->
+  <section id="modes" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Два режима игры</h2>
+        <p>Выбирай под настроение — или попробуй оба.</p>
+      </div>
+      <div class="modes-grid">
+
+        <div class="mode-card mode-relaxed">
+          <div class="mode-badge">Расслабленный</div>
+          <h3>В любом порядке</h3>
+          <p class="mode-desc">Собирай номера так, как их встречаешь. Ничего не пропускаешь, ничего не ждёшь.</p>
+          <ul class="mode-list">
+            <li>Отмечай любой номер</li>
+            <li>Идеально для поездок и прогулок</li>
+            <li>Никакого давления</li>
+          </ul>
+        </div>
+
+        <div class="mode-card mode-strict">
+          <div class="mode-badge badge-hard">Хардкор</div>
+          <h3>Строгий: 000 → 999</h3>
+          <p class="mode-desc">Каждый следующий номер — только по порядку. Игра для терпеливых.</p>
+          <ul class="mode-list">
+            <li>000, потом 001, потом 002…</li>
+            <li>Пропущенный номер — загадка на недели</li>
+            <li>Настоящий челлендж</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="section section-soft">
+    <div class="container">
+      <div class="section-head">
+        <h2>Команда</h2>
+        <p>Пока нас мало — но мы уже делаем игру, в которую сами хотим играть.</p>
+      </div>
+
+      <div class="team-card">
+        <div class="team-photo-wrap">
+          <!-- Замените src на свою фотографию. Положите её в assets/photo.jpg -->
+          <img src="assets/photo.jpg" alt="Фото автора" class="team-photo"
+               onerror="this.style.display='none'; this.parentElement.classList.add('team-photo-empty')">
+          <div class="team-photo-fallback">PH</div>
+        </div>
+
+        <div class="team-info">
+          <span class="team-dev-badge">
+            <span class="pulse-dot"></span>
+            В разработке с 28 декабря 2026
+          </span>
+
+          <h3>Алексис</h3>
+          <p class="team-role">Автор идеи, разработчик, дизайнер — одним словом, всё сразу</p>
+
+          <p class="team-bio">
+            Привет! Я — тот человек, который однажды ехал в машине и задумался: а можно ли собрать все номера от 000 до 999? Оказалось — да, и это затягивает. Так появился Plate Hunter. Делаю его по вечерам и выходным, на чистом энтузиазме, потому что это игра, в которую сам хочу играть.
+          </p>
+
+          <blockquote class="team-quote">
+            «Поиск превращает жизнь в игру, а игра — в искусство.»
+          </blockquote>
+
+          <ul class="team-facts">
+            <li>Люблю дальние поездки и трассы — там номера попадаются редко</li>
+            <li>Верю, что лучший способ проверить идею — сделать её и показать людям</li>
+            <li>Отвечаю на всё лично: от багов до идей</li>
+          </ul>
+
+          <div class="team-contacts">
+            <a href="mailto:support@example.com" class="team-contact-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="M22 6l-10 7L2 6"/>
+              </svg>
+              <span>Написать</span>
+            </a>
+            <a href="https://github.com/rosquita-alexis" class="team-contact-link" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.5.12-3.12 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.5 3.17-1.18 3.17-1.18.65 1.62.25 2.82.13 3.12.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.4-5.26 5.69.4.35.77 1.04.77 2.1v3.1c0 .31.2.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ROADMAP -->
+      <div class="roadmap">
+        <div class="roadmap-header">
+          <h3 class="roadmap-title">Дорожная карта</h3>
+          <span class="roadmap-count">1 / 4</span>
+        </div>
+        <div class="roadmap-progress">
+          <div class="roadmap-progress-fill" style="width: 25%"></div>
+        </div>
+
+        <div class="roadmap-track">
+          <div class="roadmap-item done">
+            <div class="roadmap-dot">✓</div>
+            <div class="roadmap-text">
+              <div class="roadmap-label">Сайт на GitHub</div>
+              <div class="roadmap-status">Готово</div>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <div class="roadmap-dot"></div>
+            <div class="roadmap-text">
+              <div class="roadmap-label">Свой домен</div>
+              <div class="roadmap-status">В планах</div>
+            </div>
+          </div>
+          <div class="roadmap-item active">
+            <div class="roadmap-dot"></div>
+            <div class="roadmap-text">
+              <div class="roadmap-label">Android-версия</div>
+              <div class="roadmap-status">В работе</div>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <div class="roadmap-dot"></div>
+            <div class="roadmap-text">
+              <div class="roadmap-label">iOS-версия</div>
+              <div class="roadmap-status">В планах</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="team-note">
+        Проект открыт к идеям и фидбэку. Если у вас есть мысли, что добавить или что улучшить — напишите.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container narrow">
+      <div class="section-head">
+        <h2>Частые вопросы</h2>
+      </div>
+      <details class="faq-item" open>
+        <summary>Приложение бесплатное?</summary>
+        <p>Да, Plate Hunter будет бесплатным. Без рекламы и подписок на старте.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Нужен ли интернет?</summary>
+        <p>Нет. Распознавание работает прямо на телефоне, коллекция хранится локально. Интернет понадобится только для обмена дубликатами в будущих версиях.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Куда отправляются фото номеров?</summary>
+        <p>Никуда. Кадры обрабатываются на устройстве и не покидают телефон. Сохраняются только три цифры, дата и (опционально) место находки.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Когда выйдет приложение?</summary>
+        <p>Сейчас в разработке. Следите за обновлениями — кнопки App Store и Google Play появятся здесь, как только будет релиз.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Будет ли версия для iOS?</summary>
+        <p>Да, в планах после релиза на Android.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-final">
+    <div class="container">
+      <h2>Готовы начать охоту?</h2>
+      <p>Скоро в Google Play. Оставьте закладку — здесь появятся ссылки на скачивание.</p>
+      <a href="#" class="btn btn-primary" aria-disabled="true">Скоро в Google Play</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <a href="./" class="logo">
+          <span class="logo-mark">PH</span>
+          <span>Plate Hunter</span>
+        </a>
+        <p class="footer-note">Игра-коллекционер автомобильных номеров.</p>
+      </div>
+      <nav class="footer-nav">
         <a href="privacy.html">Политика конфиденциальности</a>
         <a href="support.html">Поддержка</a>
       </nav>
     </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Plate Hunter</span>
+    </div>
   </footer>
+
 </body>
 </html>
