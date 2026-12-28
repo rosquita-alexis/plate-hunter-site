@@ -67,6 +67,7 @@ a:hover { color: var(--accent-hover); }
   display: grid;
   place-items: center;
   font-size: 13px;
+  font-weight: 800;
   letter-spacing: 0.5px;
 }
 .nav-links {
@@ -104,11 +105,18 @@ a:hover { color: var(--accent-hover); }
   font-size: clamp(36px, 5.2vw, 56px);
   line-height: 1.1;
   letter-spacing: -0.02em;
-  margin-bottom: 18px;
+  margin-bottom: 14px;
 }
 .highlight { color: var(--accent); }
-.lead {
+.hero-slogan {
   font-size: 18px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 16px;
+  letter-spacing: -0.01em;
+}
+.lead {
+  font-size: 17px;
   color: var(--muted);
   margin-bottom: 28px;
   max-width: 520px;
@@ -356,6 +364,66 @@ a:hover { color: var(--accent-hover); }
 }
 .mode-strict .mode-list li::before { background: #ef4444; }
 
+/* Why Toporiki */
+.why-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 48px;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.why-text p {
+  color: var(--muted);
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+.why-text p strong { color: var(--fg); font-weight: 700; }
+.why-slogan {
+  font-weight: 700;
+  color: var(--accent) !important;
+  font-size: 17px !important;
+  margin-top: 20px !important;
+}
+.why-icon {
+  text-align: center;
+}
+.app-icon-preview {
+  width: 180px;
+  height: 180px;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  display: grid;
+  place-items: center;
+  margin: 0 auto 16px;
+  box-shadow:
+    0 20px 50px -12px rgba(37, 99, 235, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+  position: relative;
+  overflow: hidden;
+}
+.app-icon-preview::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.3), transparent 60%);
+  pointer-events: none;
+}
+.app-icon-number {
+  font-size: 82px;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: -6px;
+  line-height: 1;
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.app-icon-caption {
+  font-size: 13px;
+  color: var(--muted);
+}
+
 /* Team */
 .team-card {
   display: grid;
@@ -389,7 +457,7 @@ a:hover { color: var(--accent-hover); }
 .team-photo-fallback {
   display: none;
   font-size: 64px;
-  font-weight: 800;
+  font-weight: 900;
   color: var(--accent);
   letter-spacing: 2px;
 }
@@ -689,6 +757,7 @@ a:hover { color: var(--accent-hover); }
   .steps, .features-grid { grid-template-columns: 1fr 1fr; }
   .modes-grid { grid-template-columns: 1fr; }
   .nav-links { display: none; }
+  .why-grid { grid-template-columns: 1fr; gap: 32px; text-align: center; }
   .team-card {
     grid-template-columns: 1fr;
     gap: 24px;
@@ -719,4 +788,6 @@ a:hover { color: var(--accent-hover); }
     gap: 14px;
   }
   .roadmap-text { align-items: flex-start; }
+  .app-icon-preview { width: 140px; height: 140px; border-radius: 32px; }
+  .app-icon-number { font-size: 64px; }
 }
